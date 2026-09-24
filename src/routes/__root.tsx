@@ -107,7 +107,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "Organization",
           name: "Remb∞bine",
           description: "Numérisation artisanale de films Super 8 et 8 mm.",
-          email: "remboobine@gmail.com",
+          email: "contact@remboobine.fr",
           telephone: "+33766269483",
         }),
       },

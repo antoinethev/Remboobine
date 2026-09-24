@@ -23,7 +23,7 @@ function Legal() {
           <div>
             <h2 className="font-display text-xl text-primary">Éditeur du site</h2>
             <p>Remb∞bine — atelier de numérisation Super 8 et 8 mm.</p>
-            <p>Contact : <a href="mailto:remboobine@gmail.com" className="text-coral hover:underline">remboobine@gmail.com</a> — 07 66 26 94 83</p>
+            <p>Contact : <a href="mailto:contact@remboobine.fr" className="text-coral hover:underline">contact@remboobine.fr</a> — 07 66 26 94 83</p>
           </div>
           <div>
             <h2 className="font-display text-xl text-primary">Hébergement</h2>

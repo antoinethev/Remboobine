@@ -31,7 +31,7 @@ export const Route = createFileRoute("/")({
           name: "Remb∞bine",
           description: "Numérisation artisanale de films Super 8 et 8 mm.",
           telephone: "+33766269483",
-          email: "remboobine@gmail.com",
+          email: "contact@remboobine.fr",
           areaServed: "FR",
           priceRange: "€€",
         }),
@@ -497,9 +497,9 @@ function ContactCTA() {
               <span className="grid h-12 w-12 place-items-center rounded-full border border-cream/30 text-coral-soft">☎</span>
               <span className="font-display text-2xl group-hover:text-coral-soft">07 66 26 94 83</span>
             </a>
-            <a href="mailto:remboobine@gmail.com" className="flex items-center gap-4 group">
+            <a href="mailto:contact@remboobine.fr" className="flex items-center gap-4 group">
               <span className="grid h-12 w-12 place-items-center rounded-full border border-cream/30 text-coral-soft">✉</span>
-              <span className="font-display text-2xl group-hover:text-coral-soft">remboobine@gmail.com</span>
+              <span className="font-display text-2xl group-hover:text-coral-soft">contact@remboobine.fr</span>
             </a>
           </div>
         </div>

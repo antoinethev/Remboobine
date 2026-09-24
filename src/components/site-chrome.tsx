@@ -133,7 +133,7 @@ export function Footer() {
           <p className="mt-6 text-sm text-primary/70">
             <a href="tel:+33766269483" className="font-medium text-coral hover:underline">07 66 26 94 83</a>
             <span className="mx-2">·</span>
-            <a href="mailto:remboobine@gmail.com" className="font-medium text-coral hover:underline">remboobine@gmail.com</a>
+            <a href="mailto:contact@remboobine.fr" className="font-medium text-coral hover:underline">contact@remboobine.fr</a>
           </p>
         </div>
         <div>
