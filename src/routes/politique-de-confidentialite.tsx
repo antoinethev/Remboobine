@@ -25,7 +25,7 @@ function Privacy() {
             <h2 className="font-display text-xl text-primary">Qui collecte tes données ?</h2>
             <p>
               Remb∞bine, atelier artisanal de numérisation Super 8 et 8 mm. Contact :{" "}
-              <a href="mailto:remboobine@gmail.com" className="text-coral hover:underline">remboobine@gmail.com</a> — 07 66 26 94 83.
+              <a href="mailto:contact@remboobine.fr" className="text-coral hover:underline">contact@remboobine.fr</a> — 07 66 26 94 83.
             </p>
           </div>
           <div>
@@ -63,7 +63,7 @@ function Privacy() {
             <p>
               Conformément au RGPD, tu peux à tout moment demander l'accès, la rectification ou la suppression
               de tes données en écrivant à{" "}
-              <a href="mailto:remboobine@gmail.com" className="text-coral hover:underline">remboobine@gmail.com</a>.
+              <a href="mailto:contact@remboobine.fr" className="text-coral hover:underline">contact@remboobine.fr</a>.
               Ta demande sera traitée sous 30 jours.
             </p>
           </div>

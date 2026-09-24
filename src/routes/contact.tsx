@@ -34,9 +34,9 @@ function ContactPage() {
               <span className="grid h-12 w-12 place-items-center rounded-full bg-primary text-primary-foreground">☎</span>
               <span className="font-display text-2xl group-hover:text-coral">07 66 26 94 83</span>
             </a>
-            <a href="mailto:remboobine@gmail.com" className="flex items-center gap-4 text-primary group">
+            <a href="mailto:contact@remboobine.fr" className="flex items-center gap-4 text-primary group">
               <span className="grid h-12 w-12 place-items-center rounded-full bg-primary text-primary-foreground">✉</span>
-              <span className="font-display text-2xl group-hover:text-coral">remboobine@gmail.com</span>
+              <span className="font-display text-2xl group-hover:text-coral">contact@remboobine.fr</span>
             </a>
           </div>
           <div className="mt-10 rounded-2xl border border-primary/10 bg-cream/70 p-6 text-sm text-primary/70">
