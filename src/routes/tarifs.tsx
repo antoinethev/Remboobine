@@ -38,9 +38,9 @@ function TarifsPage() {
           <h2 className="font-display text-3xl text-primary">Options & suppléments</h2>
           <div className="mt-6 divide-y divide-primary/10 rounded-2xl border border-primary/10 bg-cream/70">
             {reelOptions.map((s) => (
-              <div key={s.name} className="flex items-center justify-between gap-4 p-5">
-                <span className="text-primary">{s.name}</span>
-                <span className="font-display text-lg text-coral">{s.price} €</span>
+              <div key={s.name} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 p-5">
+                <span className="min-w-0 text-primary">{s.name}</span>
+                <span className="whitespace-nowrap text-right font-display text-lg text-coral">{s.price} €</span>
               </div>
             ))}
           </div>
