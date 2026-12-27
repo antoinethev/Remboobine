@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { Header, Footer } from "@/components/site-chrome";
+import { ReelPricing } from "@/components/reel-pricing";
 import heroPoster from "@/assets/hero-poster.jpg";
 
 import reelsMacro from "@/assets/reels-macro.jpg";
@@ -290,99 +291,19 @@ function Benefits() {
 
 /* -------------------------------- PRICING ------------------------------- */
 function Pricing() {
-  const plans = [
-    {
-      name: "Découverte",
-      price: "à partir de 18€",
-      per: "/ bobine",
-      desc: "Pour tester avant de confier toute votre archive.",
-      features: ["1 à 3 bobines", "1080p Full HD (.mp4)", "Lien de téléchargement sécurisé", "Clé USB en option"],
-      highlight: false,
-    },
-    {
-      name: "Famille",
-      price: "à partir de 15€",
-      per: "/ bobine",
-      desc: "La formule la plus choisie.",
-      features: [
-        "4 à 15 bobines",
-        "1080p Full HD (.mp4)",
-        "Lien de téléchargement sécurisé",
-        "Clé USB en option",
-        "Réponse prioritaire sous 12h",
-      ],
-      highlight: true,
-    },
-    {
-      name: "Patrimoine",
-      price: "sur devis",
-      per: "",
-      desc: "Grandes archives ou fonds associatifs.",
-      features: [
-        "16 bobines et plus",
-        "1080p Full HD (.mp4)",
-        "Lien de téléchargement sécurisé",
-        "Clé USB en option",
-        "Suivi personnalisé",
-      ],
-      highlight: false,
-    },
-
-  ];
   return (
     <section id="tarifs" className="mx-auto max-w-7xl px-6 pb-10 pt-10 md:pt-14">
-      <div className="mb-14 max-w-2xl">
+      <div className="mb-8 max-w-2xl">
         <p className="text-xs font-semibold uppercase tracking-[0.22em] text-coral">Tarifs</p>
         <h2 className="mt-3 font-display text-4xl font-semibold text-primary md:text-5xl">
           Un devis gratuit et sans engagement en 24h
         </h2>
         <p className="mt-4 text-primary/70">
-          Les tarifs varient selon la taille des bobines. Ces indications vous donnent un ordre d'idée.
-          Le devis final est toujours gratuit et sans engagement.
+          Trois tailles, trois prix par bobine. Identifiez le diamètre de vos bobines avec notre guide.
+          Le devis est toujours gratuit et sans engagement.
         </p>
-
       </div>
-      <div className="grid gap-6 md:grid-cols-3">
-        {plans.map((p) => (
-          <div
-            key={p.name}
-            className={`relative flex flex-col rounded-3xl border p-8 transition ${
-              p.highlight
-                ? "border-coral bg-cream shadow-[var(--shadow-lift)] md:-translate-y-4"
-                : "border-primary/10 bg-cream/60 hover:border-coral/40"
-            }`}
-          >
-            {p.highlight && (
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-coral px-4 py-1 text-[10px] font-semibold uppercase tracking-widest text-cream">
-                Le plus choisi
-              </span>
-            )}
-            <h3 className="font-display text-2xl text-primary">{p.name}</h3>
-            <p className="mt-2 text-sm text-primary/60">{p.desc}</p>
-            <div className="mt-6 flex flex-wrap items-baseline gap-1">
-              <span className="font-display text-4xl text-primary">{p.price}</span>
-              <span className="whitespace-nowrap text-sm text-primary/60">{p.per}</span>
-            </div>
-            <ul className="mt-6 flex-1 space-y-2 text-sm text-primary/80">
-              {p.features.map((f) => (
-                <li key={f} className="flex gap-2">
-                  <span className="text-coral">✓</span> {f}
-                </li>
-              ))}
-            </ul>
-            <Link
-              to="/contact"
-              className={`mt-8 rounded-full px-6 py-3 text-center text-sm font-semibold transition ${
-                p.highlight
-                  ? "bg-primary text-primary-foreground hover:bg-coral"
-                  : "border border-primary/25 text-primary hover:border-coral hover:text-coral"
-              }`}
-            >
-              Demander un devis
-            </Link>
-          </div>
-        ))}
-      </div>
+      <ReelPricing />
     </section>
   );
 }
