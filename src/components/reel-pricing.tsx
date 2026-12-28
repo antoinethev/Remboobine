@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import guide from "@/assets/guide-tailles-bobines.jpeg.asset.json";
+import guide from "@/assets/guide-tailles-bobines.jpeg";
 import { reelPrices } from "./reel-prices";
 
 export function ReelPricing({ firstImage = false }: { firstImage?: boolean }) {
@@ -7,7 +7,7 @@ export function ReelPricing({ firstImage = false }: { firstImage?: boolean }) {
     <div data-testid="reel-pricing">
       <figure className="overflow-hidden rounded-3xl border border-primary/10 bg-cream/60">
         <img
-          src={guide.url}
+          src={guide}
           alt="Guide des tailles des bobines Super 8 et 8 mm : petite de 7,5 cm, moyenne de 12,5 cm et grande de 18 cm de diamètre."
           width={1920}
           height={1080}
